@@ -10,6 +10,36 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 
 # Kto jest kim
 
+## Znane postacie w społeczności
+
 * Adminełe - władca forumki, nikt nigdy nie poznał jego tożsamości; słynie z niezwykle kiepskiego zasięgu własnych postów, co podobno wynika z tego, że nie chce płacić fejsbuczkowi. Autor licznych celnych puent wyrażonych w komentarzach. [Kolekcjonuje śmieszne obrazki](https://github.com/Trolololodev/memesitory).
-* Piotr Cali - niezwykle lubiany i popularny uczestnik zaskakujących i inspirujących sytuacji mających miejsce w januszeksach i/lub korpo, które opisywał pierwotnie na forumce a później na swojej własnej fejsbuczkowej stronce. Niektórzy komentatorzy wytykają mu zbyt częste spożywanie alkoholu i mylenie dni tygodnia, ale wszyscy czekają na kolejne frapujące doniesienia. Jego najbardziej znana historia to o tym jak [prezes januszeksu pobił informatyka](https://www.facebook.com/103237541710826/posts/103312845036629/).
-* Mokebe Głuszak - postać przez jednych uwielbiana a przez innych blokowana jako że nie każdemu pasuje jego twórczość: nie trzyma się go żadna polityczna poprawność i wydaje się w nim istnieć nieokiełznana dzikość. Balansuje on na krawędzi wnikliwych obserwacji, komentowania rzeczywistości i obrażania ludzi poprzez liczne zwariowane prowokacje, reakcje, żarty. Taki, chciałoby się rzec, [nygus](https://pl.wikipedia.org/wiki/Nygus). Zarówno Facebook go prześladuje jak i adminełe ogranicza, wszystkie posty Mokebe obecnie muszą przechodzą przez moderację i muszą być ręcznie akceptowane, co sprawia, ze Mokebe korzysta z wielu zapasowych kont, aby móc swobodnie uczestniczyć w forumce.
+* Cali - niezwykle lubiany i popularny uczestnik zaskakujących i inspirujących sytuacji mających miejsce w januszeksach i/lub korpo, które opisywał pierwotnie na forumce a później na swojej własnej fejsbuczkowej stronce. Niektórzy komentatorzy wytykają mu zbyt częste spożywanie alkoholu i mylenie dni tygodnia, ale wszyscy czekają na kolejne frapujące doniesienia. Jego najbardziej znana historia to o tym jak [prezes januszeksu pobił informatyka](https://www.facebook.com/103237541710826/posts/103312845036629/).
+* Mokebe - postać przez jednych uwielbiana a przez innych blokowana jako że nie każdemu pasuje jego twórczość: nie trzyma się go żadna polityczna poprawność i wydaje się w nim istnieć nieokiełznana dzikość. Balansuje on na krawędzi wnikliwych obserwacji, komentowania rzeczywistości i obrażania ludzi poprzez liczne zwariowane prowokacje, reakcje, żarty. Taki, chciałoby się rzec, [nygus](https://pl.wikipedia.org/wiki/Nygus). Zarówno Facebook go prześladuje jak i adminełe ogranicza, wszystkie posty Mokebe obecnie muszą przechodzą przez moderację i muszą być ręcznie akceptowane, co sprawia, ze Mokebe korzysta z wielu zapasowych kont, aby móc swobodnie uczestniczyć w forumce.
+* Grzegorz Kowalski - autor licznych nieznośnie długich postów i osoba stojąca za forsowaniem nowomowy i dziwnych zwyczajów zapożyczonych z imageboardów; podejrzewany o zaburzenia psychiczne z tytułu dosłownego odczytywania słów innych ludzi i traktowania ich z trudną do wyjaśnienia powagą, naiwnością i dobrocią; propagator kontrowersyjnych poglądów na temat tego, że Linuks nie jest prawdziwym systemem operacyjnym, jego użytkownicy to osoby o zubożonej mentalności, energy drinki są zdrowe, dark mode jest lepszy niż light mode i wielu innych. Wielokrotnie targany emocjami opuszczał i wracał na forumkę.
+* Albert - [znękany emocjami](https://www.facebook.com/albatrosZippaoff/photos/pb.100059189784863.-2207520000../565689240257450/?type=3) młody zagubiony człowiek, wieloletni [bloger technologiczny](https://www.dobreprogramy.pl/@albatroszippa), który przybył na forumkę szukać pracy a stał się kozłem ofiarnym toksyczności sporej części społeczności forumke; jeden z niewielu zbanowanych wiecznie przez adminełe, który praktycznie nigdy nie stosuje tego typu praktyk; dziedzictwem Alberta jest wyzywanie ludzi od "paszteciarzy".
+* Zalewska - wyśmiewająca biedaków i nakierowana na wysokie zarobki młoda polska inżynierka wykształcona w Niemczech. Ze względu na ciągłe porównywanie swojego wynagrodzenia jakie uzyskała w Niemczech zaraz po studiach, do tego, które mają seniorzy w Polsce, przyjęło się mierzyć niektóre wartości liczbowe w jednostce "ZAL" odpowiadającej jednemu wynagrodzeniu Zalewskiej. Poza tym, osoba słynąca z lakonicznych wypowiedzi, oschłego traktowania ludzi oraz [dramy z rekrutywką](https://www.facebook.com/groups/2236541863226146/posts/3144773685736288/), w ramach której poprzysięgła zemstę.
+* Sylwia Jarząb - jedyna rekrutywka na forumce, która jest prawdziwie akceptowana przez społeczność i bierze aktywny udział w komentarzach. Tylko ona jest uprawniona do używania emotikonki :v.
+* Michalina Boguszewska - właścicielka domeny rekrutywka.pl, zasłynęła m.in. próbą zorganizowana pato-streamu z inscenizowanej rekrutacji Alberta Stasika oraz z [dramy z Katarzyną Zalewską](https://www.facebook.com/groups/2236541863226146/posts/3144773685736288/), po której znużona powstałym zamieszaniem usunęła się w cień.
+* Ernest Leśniak - całymi miesiącami forsował komentarze o treści "nie wiem, nie pracuje w IT" aż zyskał rozpoznawalność.
+
+## Inni
+
+* Maciek Aniserowicz - znany vloger, bloger, mówca, szkoleniowiec i wydawca kursów, który na forum znany jest z opracowania [Bath Driven Development](https://www.facebook.com/groups/2236541863226146/posts/2659840670896261/).
+* Waldek Pietrzak - polski programista milioner, pierwszy milion zarobił [pracując przez 10 lat na 2.5 etatu](https://www.youtube.com/watch?v=icfYmcLv37I); obecnie uczy innych jak podążać jego śladem, [kupuje drogie samochody](https://www.youtube.com/watch?v=G-0kMThQlBQ), daje wywiady. Adminełe wbijał mu różne szpile, więc Waldek [urażony brakiem kultury](https://www.facebook.com/photo/?fbid=5301720533172685&set=p.5301720533172685&__tn__=%2CO*F) obecnie nieczęsto się udziela.
+
+# Gwara i kulturowe odniesienia
+
+## Podstawowe wyrażenia
+
+* 1 ZAL - odpowiednik finansowy jednego miesięcznego wynagrodzenia Zalewskiej
+* [Austriacki akwarelista](https://pl.wikipedia.org/wiki/Malarstwo_Adolfa_Hitlera) - treść bez przyczyny wpisywana często w otwarte ankiety jako rodzaj żartu
+* Frątaś - front-end developer
+* Linuś - zwolennik, użytkownik, administrator podsystemu Linuks
+* OPek / OPka / OPuncja - spolszczenie angielskiego skrótu OP = Original Poster, czyli autor pierwszego wpisu w wątku
+* SubOPek /SubOPka - autor komentarza pierwszego poziomu pod wpisem OPa lub OPki
+* Sushi - jedzenie typowego programisty 15k
+
+## Zwroty
+
+* gdzie widełki - gdy ktoś próbuje jawnie lub niejawnie rekrutować bez podania stawki
+* where wady - gdy z postu OPa lub OPki nie wynika problem
