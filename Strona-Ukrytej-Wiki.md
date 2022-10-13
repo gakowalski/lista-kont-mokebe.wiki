@@ -42,8 +42,9 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 ## Zwroty
 
 * gdzie widełki - gdy ktoś próbuje jawnie lub niejawnie rekrutować bez podania stawki
-* where wady - gdy z postu OPa lub OPki nie wynika problem
+* where wady - gdy z postu OPa lub OPki nie wynika żaden problem do rozwiązania
 
 # Tradycje, zwyczaje, zasady
 
 * Robienie zamkniętych ankiet uznawane jest za obraźliwe
+* Wątek wstydu - gdy nowy członek forumki wchodzi w dorosłość tworzy żenujący post pod którym powstają setki komentarzy wprost wskazujących, że autor winien się srogo wstydzić
