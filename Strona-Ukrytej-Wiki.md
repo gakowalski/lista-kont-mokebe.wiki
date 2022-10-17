@@ -24,7 +24,11 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 * Michalina Boguszewska ♒ - właścicielka domeny rekrutywka.pl, zasłynęła m.in. próbą zorganizowana pato-streamu z inscenizowanej rekrutacji Alberta Stasika oraz z [dramy z Katarzyną Zalewską](https://www.facebook.com/groups/2236541863226146/posts/3144773685736288/), po której znużona powstałym zamieszaniem usunęła się w cień.
 * Ernest Leśniak - całymi miesiącami forsował komentarze o treści "nie wiem, nie pracuje w IT" aż zyskał rozpoznawalność.
 
-## Inni
+## Osoby, które nie zdobyły należnej im rozpoznawalności
+
+* Fornal - autor ogromnej ilości jakościowych graficznych ilustracji do codzienności forumki, który z niewiadomych przyczyn nigdy nie jest wspominany przy jakiejkolwiek okazji. Podobno istnieją tylko dwie osoby na całej forumce, które kiedykolwiek w publicznym komentarzu doceniły pracę tego lokalnego artysty.
+
+## Celebryci pozaforumkowi
 
 * Maciek Aniserowicz ♒ - znany vloger, bloger, mówca, szkoleniowiec i wydawca kursów, który na forum znany jest z opracowania [Bath Driven Development](https://www.facebook.com/groups/2236541863226146/posts/2659840670896261/).
 * Waldek Pietrzak - polski programista milioner, pierwszy milion zarobił [pracując przez 10 lat na 2.5 etatu](https://www.youtube.com/watch?v=icfYmcLv37I); obecnie uczy innych jak podążać jego śladem, [kupuje drogie samochody](https://www.youtube.com/watch?v=G-0kMThQlBQ), daje wywiady. Adminełe wbijał mu różne szpile, więc Waldek [urażony brakiem kultury](https://www.facebook.com/photo/?fbid=5301720533172685&set=p.5301720533172685&__tn__=%2CO*F) obecnie nieczęsto się udziela.
@@ -33,7 +37,7 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 
 ## Podstawowe wyrażenia
 
-* 1 ZAL - odpowiednik finansowy jednego miesięcznego wynagrodzenia Zalewskiej
+* 1 ZAL - odpowiednik finansowy jednego miesięcznego wynagrodzenia Zalewskiej opracowany przez Rysia Snajpera, który próbował też wprowadzić jednostkę "jednego kukiza" (KKZ) do podawania stawek godzinowych, ale tylko "jedna zalewska" się przyjęła do stosowania
 * [Austriacki akwarelista](https://pl.wikipedia.org/wiki/Malarstwo_Adolfa_Hitlera) - treść bez przyczyny wpisywana często w otwarte ankiety jako rodzaj żartu
 * Frątaś - front-end developer
 * Linuś - zwolennik, użytkownik, administrator podsystemu Linuks
@@ -44,6 +48,7 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 ## Zwroty
 
 * gdzie widełki - gdy ktoś próbuje jawnie lub niejawnie rekrutować bez podania stawki
+* where funny - gdy z postu OPa lub OPki nie wynika nic zabawnego
 * where wady - gdy z postu OPa lub OPki nie wynika żaden problem do rozwiązania
 
 # Tradycje, zwyczaje, zasady
