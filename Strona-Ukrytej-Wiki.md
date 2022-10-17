@@ -54,7 +54,7 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 # Tradycje, zwyczaje, zasady
 
 * Robienie zamkniętych ankiet uznawane jest za obraźliwe
-* Wątek wstydu - gdy nowy członek forumki wchodzi w dorosłość tworzy żenujący post pod którym powstają setki komentarzy wprost wskazujących, że autor winien się srogo wstydzić
+* Wątek wstydu - gdy nowy członek forumki wchodzi w dorosłość tworzy żenujący post pod którym powstają setki komentarzy wprost wskazujących, że autor winien się srogo wstydzić; w [szczególnych przypadkach](https://www.facebook.com/groups/2236541863226146/posts/3311173105763011/) powstają rekurencyjne wpisy o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311280352418953/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311261385754183/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311226552424333/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311224062424582/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311220682424920/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311215489092106/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311187979094857/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311182875762034/) o [wpisach](https://www.facebook.com/groups/ppbit/posts/3311178622429126/) o wpisach wstydliwych.
 * Listopad przez niektórych jest traktowany jako miesiąc [wróżb](https://www.facebook.com/groups/2236541863226146/posts/3045946152285709)
 
 # Ciekawostki
