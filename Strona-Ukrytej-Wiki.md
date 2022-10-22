@@ -58,6 +58,10 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 * Usunięcie własnego wątku wstydu uznawane jest za obraźliwe
 * Listopad przez niektórych jest traktowany jako miesiąc [wróżb](https://www.facebook.com/groups/2236541863226146/posts/3045946152285709)
 
+# Ubiór, moda, higiena
+
+* W dobrym obyczaju jest mieć [jakościowe skarpetki](https://www.facebook.com/groups/2236541863226146/posts/3283527321860923/) a prawdziwa elita programowania nosi [podkolanówki](https://www.facebook.com/groups/2236541863226146/posts/3168748383338818/) i [zakolanówki](https://www.facebook.com/groups/2236541863226146/posts/3277324205814568/)
+
 # Ciekawostki
 
 * Znaki zodiaku członków forumki nie są przypadkowe a najwięcej jest urodzonych pod znakiem [Panny ♍ i Koziorożca ♑](https://www.facebook.com/groups/2236541863226146/posts/2831168433763483/)
