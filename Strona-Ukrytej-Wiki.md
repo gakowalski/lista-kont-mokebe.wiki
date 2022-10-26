@@ -1,6 +1,6 @@
 # Wprowadzenie
 
-Dzień dobry, jestem Wiktoria Ukryta, wysłanniczka [Fundacji L.](https://www.youtube.com/watch?v=ZlH_C6ir5QI) i obserwatorka społeczności informatyczków na obszar Polski. Nasz dział HR bacznie obserwuje forumkę dostępną pod numerem 2236541863226146. Ja przygotowuje raporty dla seniorki kadrówki. Tu można się zapoznać z elementami moich raportów.
+Dzień dobry, jestem Wiktoria Ukryta, wysłanniczka [Fundacji L.](https://www.youtube.com/watch?v=ZlH_C6ir5QI) i obserwatorka społeczności informatyczków na obszar Polski. Nasz dział HR bacznie obserwuje forumkę, której nazwy nie wolno wymawiać, dostępną pod numerem 2236541863226146. Ja przygotowuje raporty dla seniorki kadrówki. Tu można się zapoznać z elementami moich raportów.
 
 # Jak korzystać z 2236541863226146
 
@@ -51,6 +51,10 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Od pewne
 * gdzie widełki - gdy ktoś próbuje jawnie lub niejawnie rekrutować bez podania stawki
 * where funny - gdy z postu OPa lub OPki nie wynika nic zabawnego
 * where wady - gdy z postu OPa lub OPki nie wynika żaden problem do rozwiązania
+
+## Memy tekstowe
+
+* "Co jest nie tak z ... ? Serio pytam" - powstały w okolicy 25 września 2022 szablon wpisu używany do zupełnie poważnego pytania o cokolwiek. Do tej pory pytano m.in. co jest nie tak z [PHP](https://www.facebook.com/groups/2236541863226146/posts/3289935357886786/), [Javą](https://www.facebook.com/groups/2236541863226146/posts/3290351611178494/), [JavaScriptem](https://www.facebook.com/groups/2236541863226146/posts/3290495671164088/) [SQL](https://www.facebook.com/groups/2236541863226146/posts/3290372954509693/), [MS SQL](https://www.facebook.com/groups/2236541863226146/posts/3290411334505855/), [C](https://www.facebook.com/groups/2236541863226146/posts/3290366361177019/), [C++](https://www.facebook.com/groups/2236541863226146/posts/3290459851167670/), [C#](https://www.facebook.com/groups/2236541863226146/posts/3290356714511317/), [Rustem](https://www.facebook.com/groups/2236541863226146/posts/3290741957806126/), [Kotlinem](https://www.facebook.com/groups/2236541863226146/posts/3290368367843485/), [typowaniem dynamicznym](https://www.facebook.com/groups/2236541863226146/posts/3291316064415382/), [członkami forumki](https://www.facebook.com/groups/2236541863226146/posts/3293553587524963/), [Excelem](https://www.facebook.com/groups/2236541863226146/posts/3290375361176119/), [forumką](https://www.facebook.com/groups/2236541863226146/posts/3293553587524963/), [Zalewską](https://www.facebook.com/groups/2236541863226146/posts/3291082887772033/), [IT](https://www.facebook.com/groups/2236541863226146/posts/3290770641136591/), [polską branżą IT](https://www.facebook.com/groups/2236541863226146/posts/3291296731083982/), [Comarchem](https://www.facebook.com/groups/2236541863226146/posts/3291216444425344/), [memem co jest nie tak](https://www.facebook.com/groups/2236541863226146/posts/3290440157836306/) i [co w ogóle jest nie tak](https://www.facebook.com/groups/2236541863226146/posts/3290646211149034/. Autorem pierwszego wpisu dotyczącego PHP wydaje się być Wiktor Balcerek.
 
 # Tradycje, zwyczaje, zasady
 
