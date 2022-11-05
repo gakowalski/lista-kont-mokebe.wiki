@@ -29,7 +29,7 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
 
 ## Celebryci pozaforumkowi
 
-* Maciek Aniserowicz ♒ - znany vloger, bloger, mówca, szkoleniowiec i wydawca kursów, który na forum znany jest z opracowania [Bath Driven Development](https://www.facebook.com/groups/2236541863226146/posts/2659840670896261/).
+* Maciek Aniserowicz ♒ - znany vloger, bloger, pisarz, mówca, szkoleniowiec i wydawca kursów na których zarobił miliony złotych. Pierwotnie programista i architekt. Na forum znany jest z opracowania [Bath Driven Development](https://www.facebook.com/groups/2236541863226146/posts/2659840670896261/).
 * Waldek Pietrzak - polski programista milioner, pierwszy milion zarobił [pracując przez 10 lat na 2.5 etatu](https://www.youtube.com/watch?v=icfYmcLv37I); obecnie uczy innych jak podążać jego śladem, [kupuje drogie samochody](https://www.youtube.com/watch?v=G-0kMThQlBQ), daje wywiady. Adminełe wbijał mu różne szpile, więc Waldek [urażony brakiem kultury](https://www.facebook.com/photo/?fbid=5301720533172685&set=p.5301720533172685&__tn__=%2CO*F) obecnie nieczęsto się udziela.
 
 # Gwara i kulturowe odniesienia
