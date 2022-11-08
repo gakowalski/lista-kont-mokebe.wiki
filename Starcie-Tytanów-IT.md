@@ -1,6 +1,6 @@
 # O starciach
 
-# Lista zawodników
+## Lista zawodników
 
 * BERKOWICZ Konrad Szczepan 🏆
 * BLIKLE Andrzej
@@ -15,7 +15,7 @@
 * TURING Alan 🏆
 * ZANDBERG Adrian 🏆
 
-# Lista dotychczasowych walk
+## Lista dotychczasowych walk
 
 * [2021-06-08](https://www.facebook.com/groups/ppbit/posts/2936593559887636/) - 🏆 Turing vs Spolsky
 * [2021-06-09](https://www.facebook.com/groups/ppbit/posts/2937422629804729/) - Wójcicka vs Streżyńska 🏆
@@ -25,11 +25,11 @@
 * [2021-07-12](https://www.facebook.com/groups/ppbit/posts/2961595877387404/) - 🏆 Berkowicz vs Osadowski
   * walka odbyła jeszcze zanim Osadowski [stał się więźniem polityczym](https://www.facebook.com/groups/ppbit/posts/3057548221125502/)
 
-# Walki planowane
+## Walki planowane
 
 * Waldemar Pietrzak vs Maciej Aniserowicz
 
-# Walki zasugerowane przez ludzi z PPBIT
+## Walki zasugerowane przez ludzi z PPBIT
 
 * Jan Pikul vs ... - trwa poszukiwanie godnego przeciwnika, Roland Wacławek wydaje się zbyt potężny dla niego
 * Janusz Filipiak vs ... - sugestie były rożne: Elon Musk, Jarosław Królewski
