@@ -31,5 +31,6 @@
 
 # Walki zasugerowane przez ludzi z PPBIT
 
+* Jan Pikul vs ... - trwa poszukiwanie godnego przeciwnika, Roland Wacławek wydaje się zbyt potężny dla niego
 * Janusz Filipiak vs ... - sugestie były rożne: Elon Musk, Jarosław Królewski
 * Mokebe vs Zalewska - na tę chwilę nie do zrealizowania bo za mało wiadomo o Zalewskiej a za dużo jest materiałów o Mokebe
