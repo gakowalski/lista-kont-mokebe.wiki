@@ -24,3 +24,12 @@
 * [2021-06-28](https://www.facebook.com/groups/ppbit/posts/2951287851751540/) - Kijowski vs Sośnierz 🏆
 * [2021-07-12](https://www.facebook.com/groups/ppbit/posts/2961595877387404/) - 🏆 Berkowicz vs Osadowski
   * walka odbyła jeszcze zanim Osadowski [stał się więźniem polityczym](https://www.facebook.com/groups/ppbit/posts/3057548221125502/)
+
+# Walki planowane
+
+* Waldemar Pietrzak vs Maciej Aniserowicz
+
+# Walki zasugerowane przez ludzi z PPBIT
+
+* Janusz Filipiak vs ... - sugestie były rożne: Elon Musk, Jarosław Królewski
+* Mokebe vs Zalewska - na tę chwilę nie do zrealizowania bo za mało wiadomo o Zalewskiej a za dużo jest materiałów o Mokebe
