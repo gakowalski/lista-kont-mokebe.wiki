@@ -62,6 +62,11 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
 * Wątek wstydu - gdy nowy członek forumki wchodzi w dorosłość tworzy żenujący post pod którym powstają setki komentarzy wprost wskazujących, że autor winien się srogo wstydzić; w [szczególnych przypadkach](https://www.facebook.com/groups/2236541863226146/posts/3311173105763011/) powstają rekurencyjne wpisy o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311280352418953/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311261385754183/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311226552424333/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311224062424582/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311220682424920/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311215489092106/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311187979094857/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311182875762034/) o [wpisach](https://www.facebook.com/groups/2236541863226146/posts/3311178622429126/) o wpisach wstydliwych.
 * Usunięcie własnego wątku wstydu uznawane jest za obraźliwe
 * Listopad przez niektórych jest traktowany jako miesiąc [wróżb](https://www.facebook.com/groups/2236541863226146/posts/3045946152285709)
+* Każdy rok ma grupę społeczną, z której forumowicze szydzą:
+  * 2020 - PHPowcy
+  * 2021 - linusie
+  * 2022 - frątasie
+  * 2023 - zapowiada się, że scrum masterzy
 
 # Ubiór, moda, higiena
 
