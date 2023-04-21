@@ -40,10 +40,10 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
 * 1 ZAL - odpowiednik finansowy jednego miesięcznego wynagrodzenia Zalewskiej opracowany przez Rysia Snajpera, który próbował też wprowadzić jednostkę "jednego kukiza" (KKZ) do podawania stawek godzinowych, ale tylko "jedna zalewska" się przyjęła do stosowania
 * [Austriacki akwarelista](https://pl.wikipedia.org/wiki/Malarstwo_Adolfa_Hitlera) - treść bez przyczyny wpisywana często w otwarte ankiety jako rodzaj żartu
 * Frątaś - front-end developer, pogardliwe określenie opracowane przez Michała Mazura, przyjęte na forumce do powszechnego stosowania
+* Bakuś - back-end developer, pogardliwe określenie
 * Linuś - zwolennik, użytkownik, administrator podsystemu Linuks
 * OPek / OPka / OPuncja - spolszczenie angielskiego skrótu OP = Original Poster, czyli autor pierwszego wpisu w wątku
 * SubOPek /SubOPka - autor komentarza pierwszego poziomu pod wpisem OPa lub OPki
-* Sushi - jedzenie typowego programisty 15k
 
 ## Zwroty
 
