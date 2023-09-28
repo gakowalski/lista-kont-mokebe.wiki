@@ -51,6 +51,7 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
 * gdzie widełki - gdy ktoś próbuje jawnie lub niejawnie rekrutować bez podania stawki
 * where funny - gdy z postu OPa lub OPki nie wynika nic zabawnego
 * where wady - gdy z postu OPa lub OPki nie wynika żaden problem do rozwiązania
+* HA TFU! JavaScript - gdy w wątku mowa o frątasiach
 
 ## Memy tekstowe
 
@@ -67,7 +68,8 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
   * 2020 - PHPowcy
   * 2021 - linusie
   * 2022 - frątasie
-  * 2023 - zapowiada się, że scrum masterzy
+  * 2023 I kwartał - scrum masterzy
+  * 2023 II-III kwartał - frątasie
 
 # Ubiór, moda, higiena
 
