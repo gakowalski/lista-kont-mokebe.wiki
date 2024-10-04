@@ -1,0 +1,46 @@
+{{Strona WWW infobox
+ |nazwa               = Forum Problemy Polskiej Branży IT
+ |nazwa oryginalna    = 
+ |grafika             = 
+ |opis grafiki        = 
+ |typ strony          = [[społeczność internetowa]]
+ |komercyjna          = nie
+ |data powstania      = 19 grudnia 2018
+ |data zamknięcia     = 
+ |autor               = Trolololodev
+ |właściciel          = 
+ |rejestracja         = wymagane konto Facebook
+ |wersje językowe     = polska
+ |commons             = 
+ |www                 = https://www.facebook.com/groups/ppbit
+}}
+{{Strona WWW infobox
+ |nazwa               = Serwis Problemy Polskiej Branży IT
+ |nazwa oryginalna    = 
+ |grafika             = 
+ |opis grafiki        = 
+ |typ strony          = [[serwis internetowy]]
+ |komercyjna          = nie
+ |data powstania      = 2020
+ |data zamknięcia     = 
+ |autor               = Trolololodev
+ |właściciel          = 
+ |rejestracja         = nie wymagana
+ |wersje językowe     = polska
+ |commons             = 
+ |www                 = https://ppbit.pl/
+}}
+'''Problemy Polskiej Branży IT''' (znane też jako '''PPBIT'''; ang. '''The Problems of Polish Tech Industry'''<ref name=":1">{{Cytuj |autor = Andrew Samu |tytuł = The Problems of the Polish Tech Industry |data = 2023-01-27 |data dostępu = 2023-10-03 |opublikowany = Magazyn Rekruter |url = https://www.magazynrekruter.pl/the-problems-of-the-polish-tech-industry/ |język = pl-PL}}</ref> lub '''Polish IT Industry Forum'''<ref>{{Cytuj |tytuł = Beyond Musk: Is The Right-Wing Shift Of Tech Spreading Worldwide? - Worldcrunch |data dostępu = 2023-10-03 |opublikowany = worldcrunch.com |url = https://worldcrunch.com/tech-science/global-tech-goes-right-wing |język = en}}</ref>) to najpopularniejsze internetowe forum dla branży IT w Polsce zrzeszające ponad 81 tys. osób<ref name=":0">{{Cytuj |tytuł = Branża IT idzie na wybory: Wolałbym programować dla Polaków, ale u nich tyle bym nie zarobił |data dostępu = 2023-09-29 |opublikowany = wyborcza.pl |url = https://wyborcza.pl/duzyformat/7,127290,30092015,branza-it-idzie-na-wybory-wolalbym-programowac-dla-polakow.html}}</ref> oraz zarazem serwis internetowy poświęcony wydarzeniom z tej branży utrzymany w konwencji satyrycznej<ref>{{Cytuj |tytuł = Wróżka Velessa – kim jest i dlaczego branża IT? Oto nasza rozmowa |data = 2021-11-23 |data dostępu = 2023-09-29 |opublikowany = Antyweb |url = https://antyweb.pl/wrozka-velessa-wywiad |język = pl}}</ref>. Pomimo tej konwencji, publikowane tam treści bywają cytowane zarówno w poważnych opracowaniach akademickich<ref>{{Cytuj |autor = Maciej Gurtowski, Jan Waszewski |tytuł = Niewidzialna infrastruktura Internetu – usługi chmurowe jako krytyczny element środowiska bezpieczeństwa. Przypadek Amazona |czasopismo = Przegląd Bezpieczeństwa Wewnętrznego |data = 2021 |data dostępu = 2023-09-29 |issn = 2080-1335 |wolumin = 13 |numer = 25 |s = 59–84 |doi = 10.4467/20801335PBW.21.021.14298 |url = http://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.ojs-doi-10_4467_20801335PBW_21_021_14298 |język = en}}</ref>, jak i prasie przeznaczonej początkującym użytkownikom komputerów<ref name=":2">{{Cytuj |tytuł = Narodowy Spis Powszechny ma luki. Można sprawdzić, czy osoba z danym PESEL-em istnieje |data = 2021-04-02 |data dostępu = 2023-09-29 |opublikowany = Komputer Świat |url = https://www.komputerswiat.pl/aktualnosci/bezpieczenstwo/narodowy-spis-powszechny-ma-luki-mozna-sprawdzic-czy-osoba-z-danym-pesel-em-istnieje/nfq32dd |język = pl}}</ref>, a reakcje społeczności forum są traktowane jako probierz poglądów<ref name=":0" /><ref>{{Cytuj |autor = Rafał Pikula |tytuł = Branża IT odpowiada na nasz tekst. "Tak, powinniśmy płacić niższe podatki, bo to my jesteśmy przyszłością tego kraju" |data = 2023-11-13 |data dostępu = 2024-09-27 |opublikowany = wyborcza.biz |url = https://wyborcza.biz/biznes/7,177150,30400223,branza-it-odpowiada-na-nasz-tekst-tak-powinnismy-placic-nizsze.html?disableRedirects=true |język = pl}}</ref>, trendów oraz nastrojów<ref>{{Cytuj |autor = Sylwia Pyzik |tytuł = Zwolnienia w Netguru. Zatrudnienie straciło około 150 osób |data = 2023-03-30 |data dostępu = 2023-09-29 |opublikowany = Magazyn Rekruter |url = https://www.magazynrekruter.pl/zwolnienia-w-netguru-zatrudnienie-stracilo-okolo-150-osob/ |język = pl}}</ref><ref>{{Cytuj |autor = Sylwia Pyzik |tytuł = Aptiv Layoffs: Will other companies follow suit? |data = 2024-03-01 |data dostępu = 2024-09-27 |opublikowany = Magazyn Rekruter |url = https://www.magazynrekruter.pl/aptiv-layoffs-will-other-companies-follow-suit/ |język = pl-PL}}</ref> wśród specjalistów technologii komputerowych. Niektóre głośne dla branży informatycznej wydarzenia celowo opisywane są z perspektywy reakcji forumowiczów, aby podkreślić ich wyjątkową istotność oraz wywołane zaskoczenie<ref name=":1" />. 
+
+Stałe motto społeczności zawarte w graficznym nagłówku forum<ref>{{Cytuj |tytuł = Problemy Polskiej Branży IT |data dostępu = 2023-09-29 |opublikowany = www.facebook.com |url = https://www.facebook.com/groups/ppbit/}}</ref> stanowi cytat z wypowiedzi [[Janusz Filipiak|Janusza Filipiaka]]<ref>{{Cytuj |tytuł = Zarobił 150 mln i „podzieli się” z pracownikami. Dlaczego szef Comarchu postanowił płacić informatykom jak na Zachodzie? |data dostępu = 2023-09-29 |opublikowany = naTemat.pl |url = https://natemat.pl/137001,zarobil-150-mln-i-podzieli-sie-z-pracownikami-dlaczego-szef-comarchu-postanowil-placic-jak-na-zachodzie |język = pl}}</ref>, założyciela [[Comarch]], jednej z największych polskich spółek informatycznych:
+
+<blockquote>Każdego specjalistę da się zastąpić skończoną liczbą stażystów</blockquote>
+
+== Odbiór ==
+Forum PPBIT chociaż popularne<ref>{{Cytuj |tytuł = Jestem moją pracą, więc tyram za darmo dla Zuckerberga, Muska i innych możnych tego świata |data = 2024-05-17 |data dostępu = 2024-09-27 |opublikowany = Spider's Web |url = https://spidersweb.pl/plus/2024/05/jestem-moja-praca-wiec-tyram-za-darmo |język = pl}}</ref> jest uznawane za okryte złą sławą<ref name=":1" /><ref>{{Cytuj |tytuł = Chamstwo w branży IT :: 4programmers.net |data dostępu = 2024-09-27 |opublikowany = 4programmers.net |url = https://4programmers.net/Forum/Off-Topic/369573-chamstwo_w_branzy_it |język = pl}}</ref> i o atmosferze niskiej kultury organizacyjnej<ref>{{Cytuj |autor = Katarzyna Marchocka |tytuł = KPI i/na kobiety w IT. |data = 2023-01-19 |data dostępu = 2023-10-06 |opublikowany = Geek Girls Carrots |url = https://gocarrots.org/kpi-i-na-kobiety-nowy-rok-nowe-trendy/ |język = en-GB}}</ref><ref>{{Cytuj |autor = Katarzyna Bielecka |tytuł = "Co ma wspólnego kobieta informatyk ze świnką morską?". Programistki o patriarchacie w IT |data = 2024-04-01 |data dostępu = 2024-09-27 |opublikowany = wyborcza.biz |url = https://wyborcza.biz/biznes/7,159911,30808808,co-ma-wspolnego-kobieta-informatyk-ze-swinka-morska-programistki.html?disableRedirects=true |język = pl}}</ref> nawet pomimo tego, że jego członkowie są skłonni w sposób zorganizowany brać udział w działaniach charytatywnych<ref>{{Cytuj |autor = zrzutka.pl |tytuł = Czynsz i jedzenie na czas szukania pracy |data = 2023-01-13 |data dostępu = 2023-10-06 |opublikowany = zrzutka.pl |url = https://zrzutka.pl/wb3wwn |język = pl}}</ref><ref>{{Cytuj odcinek|tytuł=Czy 100 000 zł rozwiąże Problemy Polskiej Branży IT? - Teleturniej Programista 100K S2E3|url=https://www.youtube.com/watch?v=Y1ueQ3VXUtk|data dostępu=2023-10-06}}</ref>. Jeżeli treści pochodzące z forum są wprost bez redagowania wykorzystywane w publikacjach prasowych, wskazanie ich źródła jest obecne, ale zarazem często utrudnione dla czytelnika do odnalezienia na różne sposoby w stosunku do innych źródeł - np. zamazany nagłówek na zrzutach ekranowych a oznaczenie tylko w zestawieniu źródeł<ref>{{Cytuj |tytuł = Jak usunąć oznaczenia z rządowego laptopa? Lepiej tego nie rób |data = 2023-10-05 |data dostępu = 2023-10-06 |opublikowany = www.benchmark.pl |url = https://www.benchmark.pl/aktualnosci/jak-usunac-oznaczenia-z-rzadowego-laptopa-lepiej-tego-nie-rob.html |język = pl}}</ref> lub odwrotnie, oznaczenie zrzutu ekranowego a pominięcie w źródłach<ref name=":2" />.
+
+== Przypisy ==
+{{Przypisy}}
+
+[[Kategoria:Fora internetowe]]
+[[Kategoria:Internetowe serwisy rozrywkowe]]
