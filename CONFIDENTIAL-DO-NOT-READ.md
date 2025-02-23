@@ -19,7 +19,8 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
 * Jarząb ♑ - jedyna rekrutywka na forumce, która jest prawdziwie akceptowana przez społeczność i bierze aktywny udział w komentarzach. Tylko ona jest uprawniona do używania emotikonki :v.
 * Boguszewska ♒ - właścicielka domeny rekrutywka.pl, zasłynęła m.in. próbą zorganizowana pato-streamu z inscenizowanej rekrutacji Alberta Stasika oraz z [dramy z Katarzyną Zalewską](https://www.facebook.com/groups/2236541863226146/posts/3144773685736288/), po której znużona powstałym zamieszaniem usunęła się w cień.
 * Leśniak - całymi miesiącami forsował komentarze o treści "nie wiem, nie pracuje w IT" aż zyskał rozpoznawalność.
-* Grudniewska ♒ - urodzona 11 lutego 1988 roku matka dwóch zdolnych córek, z których jedna ukończyła technikum informatyczne w 2022/2023 i wybrała się na politechnikę, co sugeruje, że Grudniewska miała 16 lat, gdy była w ciąży. Gratulujemy szybkiego wejścia w dorosłość! Mama wspiera córkę-informatyczkę dopytując o różne sprawki na forumce oraz postując zdjęcia swoich kulinarnych produktów, co wzbudza ogromną sympatię. Sama też pracuje w IT dzięki czemu mogła przeprowadzić się z podwarszawskiego Legionowa do stolicy i odetchnąć pełną piersią nie ryzykując wdychania gnojówki od sąsiada.
+* Grudniewska ♒ - urodzona 11 lutego 1988 roku matka dwóch zdolnych córek, z których jedna ukończyła technikum informatyczne w 2022/2023 i wybrała się na politechnikę, co sugeruje, że Grudniewska miała 16 lat, gdy była w ciąży. Gratulujemy szybkiego wejścia w dorosłość! Mama wspiera córkę-informatyczkę dopytując o różne sprawki na forumce oraz postując zdjęcia swoich kulinarnych produktów, co wzbudza ogromną sympatię. Sama też pracuje w IT dzięki czemu mogła przeprowadzić się z podwarszawskiego Legionowa do stolicy i odetchnąć pełną piersią nie ryzykując wdychania gnojówki od sąsiada albo widoku patologicznej sąsiadki-narkomanki.
+* Powrót Lechitów - główny forumkowy szur-foliarz nieustannie nawiązujący do rzekomo ukrywanej prawdy o pochodzeniu największego mocarstwa w starożytności, podupadłego w średniowieczu a zniszczonego przez Mieszka I (niemieckiego agenta i czeską marionetkę): Imperium Lechitów AKA Wielkiej Lechii. Pomimo regularnego cenzurowania Powrót Lechitów wciąż postuje i nawet moderacja nie wie jak do tego dochodzi.
 
 ## Osoby, które nie zdobyły jeszcze należnej im rozpoznawalności
 
@@ -71,7 +72,8 @@ Nowicjusze wchodzą na forumkę nie bacząc na to którędy i dlaczego. Seniorzy
   * 2021 - linusie
   * 2022 - frątasie
   * 2023 I kwartał - scrum masterzy
-  * 2023 II-III kwartał - frątasie
+  * 2023 II-III kwartał - frątasie znowu
+  * 2024 - prąptasie
 
 # Ubiór, moda, higiena
 
