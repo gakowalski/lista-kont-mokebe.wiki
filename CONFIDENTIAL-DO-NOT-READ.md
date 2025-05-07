@@ -71,22 +71,22 @@ Rok | wybrane bardziej dokuczliwe jednostki
 ## Memy obrazkowe
 
 * Oryginalnym kontentem forumki jest seria memów o Kamilku/Marcinku/Pawełku, tj. znękanym przez szefową lub scrum masterkę programiście, który jest tak wypalony, bezsilny, bierny i godzący się na wszystko, że przyjmuje z pochyloną głową każde nowe polecenie nawet jeżeli będzie to go kosztowało nadgodziny, nadwysiłek, poniżenie. Na memach postać informatyka jest zawsze przedstawiona jako tzw. "Wojak exhausted meme" a naprzeciwko jest postać dojrzałej atrakcyjnej kobiety. Typowe dialogi przedstawione między nimi:
-- "Kamilku, dlaczego przypisałeś aż osiem story pointów do tego taska? Marcin robił coś podobnego i wtedy wyszły tylko 2 story pointy. Czy jest coś o czym nie wiem?" / "Dobrze, zmienię moją estymację"
-- "Kamilku, wiem, ż jeszcze nie skończyłeś tego taska, ale czy mógłbyś udostępnić swój ekran i zrobić krótkie demo tego, co do tej pory udało Ci się zrobić?" / "Jasne, już odpalam środowisko"
-- "Marcinku, wiem, że masz do jutra zrobić 5 zadań, ale musimy zrobić retro żebyś opowiedział czemu jesteś niemiły dla mnie i PM'a" / "Dobrze"
-- "Pawełku, czemu nie przesunąłeś zadania z in-progress na done? Testerka Julka nie ma co robić. Nie było Cię na szkoleniu z obsługi tablicy?" / "Dobrze, już przesuwam zadanie"
-- "Kamilku, podobno pracujesz nad tym taskiem od tygodnia, ale okazuje się, że nie dostałeś dostępu do mockupów i dokumentacji. Mogę wiedzieć nad czym konkretnie pracowałeś przez cały ostatni tydzień?" / "... (cisza)"
-- "Pawełku, czemu wykonujesz to zadanie już trzeci dzień? Przecież miałeś tylko dodać kolorowy przycisk. Kończ to szybko. Ustawiłam wycenę na 3 a nie 21." / "Dobrze, postaram się skończyć jak najszybciej"
-- "Marcinku, przygotuj prezentację nowej funkcjonalności nawet jeśli ona nie jest jeszcze gotowa. Chcę to pokazać na spotkaniu scrum masterek. Prezentacja niech będzie kolorowa z fajerwerkami" / "Jestem zarobiony po uszy, ale przygotuję prezentację"
-- "Kamilku, wczoraj powiedziałeś, że na pewno wyrobisz się do jutra z tym taskiem. Mogłabym cię prosić o poprowadzenie dema z klientem z USA jutro wieczorem?" / "Oczywiście, zaraz to dodam do mojego kalendarza"
-- "Kamilku, wiem, że starasz się wyrobić ze swoimi zadaniami, ale wrzuciłam na jutro zaproszenie na workshopy z działem księowości zżeby doprecyzować specyfikację na następny projekt" / "Oczywiście, dodaję zaraz do mojego kalendarza"
-- "Panie Kamilku, pomimo Pana 5-letniego doświadczenia jako Java Developer musimy odrzucić Pana kandydaturę ponieważ nie ma Pan doświadczenia z AWS" / "Rozumiem, będę się jej uczyć w takim razie po pracy. Dziękuję za feedback"
-- "Panie Kamilku, wiemy że jesteś programistą backend, jednak w najbliższych trzech sprintach Błażej od frontendu jest na zwolnieniu lekarskim. Błażej mówi, że jak znasz Java to JavaScript to prawie to samo. W najbliższych trzech sprintach będziesz na pół czasu robić front" / "Rozumiem, ostatni raz frontend pisałem na studiach 5 lat temu, ale dam radę".
-- "Kamilku, od ustalania dat wydań i priorytetów naszej aplikacji to jestem odpowiedzialna ja z Product Ownerem. Ty jesteś od zapierdalania w sprintach nad zadaniami co ci wrzucamy. Zrozumiano?" / "Tak, przepraszam. Chciałem tylko powiedzieć, że mamy dług technologiczny"
-- Wariant ze słownyn żartem wobec "testów penetracyjnych": "Kamilku, zaczynamy pentesty naszego systemu, wypnij się" / "okej"
-- "Kamilku, hehehe" / "Okej"
-- Wariant żartu stylizowany na fragment teleturnieju "Jeden z dziesięciu") "Kamilku, kategoria demo z klientem z USA w piątek o 19" / "Na siebie"
-- Wariant z dwoma znękanymi programistami (najpierw mówi Pawełek a później Kamilek): "Kamilku, od wczoraj czekam na twój code review, czy możesz go zrobić?" / "Tak jest już robię Pawełku"
+  - "Kamilku, dlaczego przypisałeś aż osiem story pointów do tego taska? Marcin robił coś podobnego i wtedy wyszły tylko 2 story pointy. Czy jest coś o czym nie wiem?" / "Dobrze, zmienię moją estymację"
+  - "Kamilku, wiem, ż jeszcze nie skończyłeś tego taska, ale czy mógłbyś udostępnić swój ekran i zrobić krótkie demo tego, co do tej pory udało Ci się zrobić?" / "Jasne, już odpalam środowisko"
+  - "Marcinku, wiem, że masz do jutra zrobić 5 zadań, ale musimy zrobić retro żebyś opowiedział czemu jesteś niemiły dla mnie i PM'a" / "Dobrze"
+  - "Pawełku, czemu nie przesunąłeś zadania z in-progress na done? Testerka Julka nie ma co robić. Nie było Cię na szkoleniu z obsługi tablicy?" / "Dobrze, już przesuwam zadanie"
+  - "Kamilku, podobno pracujesz nad tym taskiem od tygodnia, ale okazuje się, że nie dostałeś dostępu do mockupów i dokumentacji. Mogę wiedzieć nad czym konkretnie pracowałeś przez cały ostatni tydzień?" / "... (cisza)"
+  - "Pawełku, czemu wykonujesz to zadanie już trzeci dzień? Przecież miałeś tylko dodać kolorowy przycisk. Kończ to szybko. Ustawiłam wycenę na 3 a nie 21." / "Dobrze, postaram się skończyć jak najszybciej"
+  - "Marcinku, przygotuj prezentację nowej funkcjonalności nawet jeśli ona nie jest jeszcze gotowa. Chcę to pokazać na spotkaniu scrum masterek. Prezentacja niech będzie kolorowa z fajerwerkami" / "Jestem zarobiony po uszy, ale przygotuję prezentację"
+  - "Kamilku, wczoraj powiedziałeś, że na pewno wyrobisz się do jutra z tym taskiem. Mogłabym cię prosić o poprowadzenie dema z klientem z USA jutro wieczorem?" / "Oczywiście, zaraz to dodam do mojego kalendarza"
+  - "Kamilku, wiem, że starasz się wyrobić ze swoimi zadaniami, ale wrzuciłam na jutro zaproszenie na workshopy z działem księowości zżeby doprecyzować specyfikację na następny projekt" / "Oczywiście, dodaję zaraz do mojego kalendarza"
+  - "Panie Kamilku, pomimo Pana 5-letniego doświadczenia jako Java Developer musimy odrzucić Pana kandydaturę ponieważ nie ma Pan doświadczenia z AWS" / "Rozumiem, będę się jej uczyć w takim razie po pracy. Dziękuję za feedback"
+  - "Panie Kamilku, wiemy że jesteś programistą backend, jednak w najbliższych trzech sprintach Błażej od frontendu jest na zwolnieniu lekarskim. Błażej mówi, że jak znasz Java to JavaScript to prawie to samo. W najbliższych trzech sprintach będziesz na pół czasu robić front" / "Rozumiem, ostatni raz frontend pisałem na studiach 5 lat temu, ale dam radę".
+  - "Kamilku, od ustalania dat wydań i priorytetów naszej aplikacji to jestem odpowiedzialna ja z Product Ownerem. Ty jesteś od zapierdalania w sprintach nad zadaniami co ci wrzucamy. Zrozumiano?" / "Tak, przepraszam. Chciałem tylko powiedzieć, że mamy dług technologiczny"
+  - Wariant ze słownyn żartem wobec "testów penetracyjnych": "Kamilku, zaczynamy pentesty naszego systemu, wypnij się" / "okej"
+  - "Kamilku, hehehe" / "Okej"
+  - Wariant żartu stylizowany na fragment teleturnieju "Jeden z dziesięciu") "Kamilku, kategoria demo z klientem z USA w piątek o 19" / "Na siebie"
+  - Wariant z dwoma znękanymi programistami (najpierw mówi Pawełek a później Kamilek): "Kamilku, od wczoraj czekam na twój code review, czy możesz go zrobić?" / "Tak jest już robię Pawełku"
 
 ## Memy tekstowe
 
